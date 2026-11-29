@@ -66,6 +66,8 @@ Variables on `openfuse-api`:
 
 If the API keeps restarting, its logs will say which key is missing. Usually it's `CPK_INTELLIGENCE_API_KEY`.
 
+Resource use measured on Railway: about 860 MB of memory across the three services (API about 380 MB, browser about 460 MB, web about 24 MB), low CPU when idle. That's roughly US$9–11 a month at Railway's list prices.
+
 ## Why Deploy OpenFuse on Railway?
 
 Railway is a singular platform to deploy your infrastructure stack. Railway will host your infrastructure so you don't have to deal with configuration, while allowing you to vertically and horizontally scale it.
