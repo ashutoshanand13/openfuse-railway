@@ -1,0 +1,2 @@
+# Keep files with LF endings even when edited on Windows.
+* text=auto eol=lf
