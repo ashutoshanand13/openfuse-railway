@@ -32,3 +32,5 @@ A deploy from the template into a fresh project (`distinguished-grace`), with pl
 - The private browser opened and read `https://example.com/` (201 in 1.1 s, then 200).
 
 Still not tested: chat and tasks (they need a real CopilotKit key and a model key).
+
+Published to the Railway marketplace on 30 Nov 2026 as "OpenFuse" (AI/ML): https://railway.com/deploy/openfuse
