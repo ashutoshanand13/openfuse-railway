@@ -1,6 +1,6 @@
 # Railway template composer settings
 
-Three services, all from GitHub repo `https://github.com/<owner>/openfuse-railway` (branch `main`). Each picks its Dockerfile with `RAILWAY_DOCKERFILE_PATH`. Nothing here is applied automatically.
+Three services, all from GitHub repo `https://github.com/ashutoshanand13/openfuse-railway` (branch `main`). Template created 30 Nov 2026, private code `VXzhET` (https://railway.com/deploy/VXzhET). Icon `icon.png` from this repo on all three services. Each picks its Dockerfile with `RAILWAY_DOCKERFILE_PATH`. Nothing here is applied automatically.
 
 ## Service: `openfuse-api`
 

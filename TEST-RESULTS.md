@@ -17,3 +17,18 @@ Railway project `openfuse-template-test` (new project; no other project touched)
 | Resources | Running: API about 380 MB, browser about 460 MB, web about 24 MB, so about 860 MB in total with low idle CPU. That is roughly US$9–11 a month at Railway's list prices. |
 
 Not tested: chat and background tasks. They need a real CopilotKit Intelligence key (free; `npx copilotkit@latest login`, then `project select`) and a model key. Every real user has to do that sign-in, so it is the main setup step this template asks of people.
+
+## Deploy from the template (30 Nov 2026)
+
+Template `VXzhET` (unpublished) was created in the composer with all 4 Template Guidelines passing: service icons, health checks (`/api/health` on the API, `/` on the web app), descriptions on all 16 variables, and private networking.
+- Services: `openfuse-api` (public on 8787, volume `/data`), `openfuse-browser` (private, volume `/data`) and `openfuse-web` (public on 8080).
+- `CPK_TELEMETRY_ID` is optional. `CPK_INTELLIGENCE_API_KEY` and `OPENAI_API_KEY` are filled in by the user.
+
+A deploy from the template into a fresh project (`distinguished-grace`), with placeholder CopilotKit and OpenAI values, came up with no manual fixes:
+- The 32-character access key was generated.
+- `PUBLIC_API_URL`, `ALLOWED_ORIGINS`, `BROWSER_WORKER_URL`, `WORKER_TOKEN` and the web app's `EXPO_PUBLIC_API_URL` all resolved to the new project's domains. The web bundle contains the new API domain.
+- `/api/health` returned 200 and `browserConfigured:true`. With a placeholder OpenAI key, `agentConfigured` also reads true.
+- 401 without signing in and for a wrong key; 200 with the right key. CORS allows only the new web domain, and a foreign-origin preflight was refused.
+- The private browser opened and read `https://example.com/` (201 in 1.1 s, then 200).
+
+Still not tested: chat and tasks (they need a real CopilotKit key and a model key).
