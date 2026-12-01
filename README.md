@@ -1,8 +1,8 @@
 # Deploy and Host OpenFuse on Railway
 
-Run [OpenFuse](https://github.com/CopilotKit/openfuse), CopilotKit's open-source personal agent, on Railway. It has its own browser, files and tasks, and it stays on, so you can hand it work from your phone and come back to the results.
+> **Withdrawn (1 Dec 2026).** OpenFuse is no longer maintained upstream; CopilotKit merged it into [OpenBot](https://github.com/CopilotKit/OpenBot). The Railway template has been unpublished and this repo is no longer updated. It's kept for reference only.
 
-[![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/deploy/openfuse?utm_medium=integration&utm_source=button&utm_campaign=openfuse)
+Run [OpenFuse](https://github.com/CopilotKit/openfuse), CopilotKit's open-source personal agent, on Railway. It has its own browser, files and tasks, and it stays on, so you can hand it work from your phone and come back to the results.
 
 ## About Hosting OpenFuse
 
